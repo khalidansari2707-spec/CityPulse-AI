@@ -37,7 +37,7 @@ export default function LandingPage() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
             </span>
-            CityPulse OS 2.0 is Live
+            Interactive Frontend Prototype · Simulated Data
           </div>
           
           <h1 className="text-5xl md:text-7xl font-display font-bold text-gray-100 leading-tight mb-6">
@@ -45,7 +45,7 @@ export default function LandingPage() {
           </h1>
           
           <p className="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
-            Unify real-time IoT telemetrics, predictive AI modeling, and automated emergency response protocols in a single, visually stunning platform.
+            Explore a simulated smart-city monitoring UI built with React and Vite — featuring random-walk zone metrics, rule-based insights, emergency mode simulation, and CSV export.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -69,10 +69,10 @@ export default function LandingPage() {
         transition={{ delay: 0.5, duration: 1 }}
         className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto px-6 mt-24 relative z-10 w-full"
       >
-        <FeatureCard icon={<ActivitySquare />} title="Real-Time Telemetry" desc="Sub-second latency IoT data ingestion." />
-        <FeatureCard icon={<BrainCircuit />} title="Neural Forecasting" desc="Anticipate gridlocks 12 hours in advance." />
-        <FeatureCard icon={<ShieldCheck />} title="Automated Response" desc="Trigger protocols without human intervention." />
-        <FeatureCard icon={<BarChart4 />} title="Granular Analytics" desc="Export CSV reports and deep-dive comparisons." />
+        <FeatureCard icon={<ActivitySquare />} title="Simulated Telemetry" desc="Client-side Math.random() updates every 3 seconds." />
+        <FeatureCard icon={<BrainCircuit />} title="Rule-Based Insights" desc="Simple score & threshold demo (no ML model)." />
+        <FeatureCard icon={<ShieldCheck />} title="Emergency Toggle" desc="Simulate zone overrides and alert states." />
+        <FeatureCard icon={<BarChart4 />} title="Analytics & CSV" desc="7-day simulated area charts and CSV export." />
       </motion.div>
 
       {/* Background Decor */}

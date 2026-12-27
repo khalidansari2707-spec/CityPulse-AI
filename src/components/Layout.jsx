@@ -105,6 +105,17 @@ export default function Layout() {
           </div>
         </header>
 
+        {/* Global Simulated Data Notice */}
+        <div
+          role="note"
+          className="px-8 py-2 bg-amber-500/10 border-b border-amber-500/30 text-xs text-amber-300 flex items-center gap-2 z-10"
+        >
+          <ShieldAlert size={14} className="shrink-0" />
+          <span>
+            <strong>Simulated Demo Data:</strong> All traffic, AQI, noise, alerts, analytics, and sponsor figures are randomly generated in the browser (`Math.random()` in <code>DataContext.jsx</code>). No live IoT sensors or trained AI models are connected.
+          </span>
+        </div>
+
         {/* Scrollable View */}
         <div className="flex-1 overflow-y-auto p-8 relative z-0">
           <Outlet />

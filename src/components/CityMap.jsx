@@ -17,8 +17,8 @@ export default function CityMap() {
   return (
     <div className="max-w-6xl mx-auto space-y-6 h-full flex flex-col">
       <div>
-        <h1 className="text-3xl font-display font-bold text-gray-100">Interactive City Topology</h1>
-        <p className="text-gray-400 mt-1">Spatial representation of live telemetrics.</p>
+        <h1 className="text-3xl font-display font-bold text-gray-100">City Zone Grid (Simulated)</h1>
+        <p className="text-gray-400 mt-1">Static CSS grid displaying simulated zone status.</p>
       </div>
 
       <div className="flex-1 glass-card p-8 bg-[#050A15]">

@@ -14,15 +14,15 @@ export default function Dashboard() {
   return (
     <div className="max-w-7xl mx-auto space-y-8">
       <div>
-        <h1 className="text-3xl font-display font-bold text-gray-100">Live Operations Dashboard</h1>
-        <p className="text-gray-400 mt-1">Real-time telemetrics across all urban zones.</p>
+        <h1 className="text-3xl font-display font-bold text-gray-100">Operations Dashboard (Simulated Data)</h1>
+        <p className="text-gray-400 mt-1">Random-walk simulated traffic, AQI, and noise values across 5 sample zones.</p>
       </div>
 
       {/* Global KPIs */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <KPICard title="City Traffic Index" value={avgTraffic} max={100} icon={<Activity />} unit="" type="traffic" />
-        <KPICard title="Global AQI Average" value={avgAqi} max={500} icon={<Wind />} unit="PM2.5" type="aqi" />
-        <KPICard title="Active Sensors" value="99.8" max={100} icon={<CheckCircle2 />} unit="%" type="safe" />
+        <KPICard title="Simulated Traffic Avg" value={avgTraffic} max={100} icon={<Activity />} unit="" type="traffic" />
+        <KPICard title="Simulated AQI Avg" value={avgAqi} max={500} icon={<Wind />} unit="PM2.5" type="aqi" />
+        <KPICard title="Simulated Zones" value={ZONES.length} max={ZONES.length} icon={<CheckCircle2 />} unit="Mock" type="safe" />
         <KPICard title="Critical Alerts" value={alerts.filter(a => a.type === 'danger').length} max={100} icon={<AlertTriangle />} unit="Active" type="danger" />
       </div>
 
@@ -119,7 +119,7 @@ function ZoneCard({ zone, data }) {
           <span className={`w-2 h-2 rounded-full animate-ping ${
             status === 'danger' ? 'bg-red-500' : status === 'warning' ? 'bg-yellow-500' : 'bg-green-500'
           }`} />
-          <span className="text-gray-400 font-mono">Live</span>
+          <span className="text-gray-400 font-mono">Sim</span>
         </div>
       </div>
 

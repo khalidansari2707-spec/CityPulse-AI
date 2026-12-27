@@ -54,9 +54,9 @@ export default function AdPanel() {
       <div className="flex justify-between items-end">
         <div>
           <h2 className="text-2xl font-display font-bold text-gray-100 flex items-center gap-2">
-            <Tag className="text-cyan-500" /> Local Sponsorships
+            <Tag className="text-cyan-500" /> Local Sponsorships (Mock UI)
           </h2>
-          <p className="text-gray-400 mt-1">Targeted local ads based on real-time environmental data.</p>
+          <p className="text-gray-400 mt-1">Hardcoded sample ad cards and placeholder revenue figures reacting to simulated AQI.</p>
         </div>
       </div>
 

@@ -37,8 +37,8 @@ export default function AIPanel() {
   return (
     <div className="max-w-5xl mx-auto space-y-8">
       <div>
-        <h1 className="text-3xl font-display font-bold text-gray-100">AI Forecasting Engine</h1>
-        <p className="text-gray-400 mt-1">Deep learning models predicting urban telemetrics 12 hours ahead.</p>
+        <h1 className="text-3xl font-display font-bold text-gray-100">Rule-Based Insights (Demo)</h1>
+        <p className="text-gray-400 mt-1">Simple formula &amp; threshold-based summary from current simulated zone values (no deep learning model).</p>
       </div>
 
       <div className="glass-card flex flex-col md:flex-row gap-6 items-center justify-between">
@@ -58,7 +58,7 @@ export default function AIPanel() {
           className="w-full md:w-auto btn-primary flex items-center justify-center gap-2 mt-6 md:mt-0"
         >
           {loading ? <RefreshCw className="animate-spin" /> : <BrainCircuit />}
-          {loading ? 'Processing Neural Net...' : 'Run Prediction Model'}
+          {loading ? 'Calculating Demo Score...' : 'Run Rule-Based Check'}
         </button>
       </div>
 
@@ -70,7 +70,7 @@ export default function AIPanel() {
             className="grid grid-cols-1 md:grid-cols-2 gap-6"
           >
             <div className="glass-card space-y-6">
-              <h3 className="text-xl font-display font-bold text-cyan-400">T+12 Forecast</h3>
+              <h3 className="text-xl font-display font-bold text-cyan-400">Simulated Outlook (Rule-Based)</h3>
               
               <div>
                 <div className="text-sm text-gray-500 uppercase font-semibold mb-1">Predicted Health Score</div>
@@ -91,7 +91,7 @@ export default function AIPanel() {
 
             <div className="glass-card border-cyan-500/30 space-y-6">
               <h3 className="text-xl font-display font-bold text-cyan-400 flex items-center gap-2">
-                <AlertTriangle size={20} /> AI Recommendations
+                <AlertTriangle size={20} /> Sample Recommendations (If/Else Rules)
               </h3>
               <ul className="space-y-4">
                 {results.recommendations.map((rec, idx) => (

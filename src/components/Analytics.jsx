@@ -39,8 +39,8 @@ export default function Analytics() {
     <div className="max-w-7xl mx-auto space-y-8">
       <div className="flex justify-between items-end">
         <div>
-          <h1 className="text-3xl font-display font-bold text-gray-100">Analytics & Reports</h1>
-          <p className="text-gray-400 mt-1">Deep dive into historical telemetrics and export data.</p>
+          <h1 className="text-3xl font-display font-bold text-gray-100">Analytics &amp; Reports (Simulated Data)</h1>
+          <p className="text-gray-400 mt-1">7-day randomly generated metrics with CSV export and print view.</p>
         </div>
         <div className="flex gap-4">
           <button onClick={handleExportCSV} className="flex items-center gap-2 bg-surface border border-cyan-500/30 hover:border-cyan-500 text-cyan-500 px-4 py-2 rounded-lg transition-colors">
